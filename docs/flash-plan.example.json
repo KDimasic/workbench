@@ -1,0 +1,30 @@
+{
+  "chip": "esp32c3",
+  "flash_mib": 4,
+  "images": [
+    {
+      "role": "bootloader",
+      "offset": 0,
+      "file": "bootloader.bin",
+      "sha256": "REPLACE_WITH_TRUSTED_SHA256"
+    },
+    {
+      "role": "partitions",
+      "offset": 32768,
+      "file": "partitions.bin",
+      "sha256": "REPLACE_WITH_TRUSTED_SHA256"
+    },
+    {
+      "role": "boot_app0",
+      "offset": 57344,
+      "file": "boot_app0.bin",
+      "sha256": "REPLACE_WITH_TRUSTED_SHA256"
+    },
+    {
+      "role": "application",
+      "offset": 65536,
+      "file": "application.bin",
+      "sha256": "REPLACE_WITH_TRUSTED_SHA256"
+    }
+  ]
+}

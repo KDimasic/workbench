@@ -3,7 +3,7 @@ import os, sys, subprocess, shutil, json, hashlib, venv
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 PACKAGES = (("arduino-cli", "ArduinoSA.CLI"), ("git", "Git.Git"))
-OWN = ("workbench.py","git_backend.py","git_panel.py","bootstrap.py","requirements.txt","SETUP.bat","START.bat","INSTALL.bat","UNINSTALL.bat","README.md","README_RU.md","NOTICE.md","CHANGELOG.md","test_workbench.py","test_git_backend.py","test_bootstrap.py",".gitignore","docs/01-setup.svg","docs/02-editor.svg","docs/03-com-safety.svg","docs/04-git.svg","examples/Serial_Blink/Serial_Blink.ino")
+OWN = ("workbench.py","git_backend.py","git_panel.py","bootstrap.py","requirements.txt","SETUP.bat","START.bat","INSTALL.bat","UNINSTALL.bat","README.md","README_RU.md","NOTICE.md","CHANGELOG.md","test_workbench.py","test_git_backend.py","test_bootstrap.py","flash_cli.py","test_flash_cli.py","FLASH_CLI.bat","docs/AUTOMATION_RU.md","docs/flash-plan.example.json",".gitignore","docs/01-setup.svg","docs/02-editor.svg","docs/03-com-safety.svg","docs/04-git.svg","examples/Serial_Blink/Serial_Blink.ino")
 MARKER = ".espworkbench-owned.json"
 def sha(p):
     with p.open("rb") as stream:

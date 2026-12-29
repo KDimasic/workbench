@@ -11,3 +11,5 @@ __pycache__/
 build/
 setup.log
 .espworkbench-owned.json
+*.used
+prepared*.json

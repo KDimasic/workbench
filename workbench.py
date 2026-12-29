@@ -1,4 +1,4 @@
-"""ESP Workbench 1.0.1-night — local Arduino CLI frontend."""
+"""ESP Workbench 1.0.2-night — local Arduino CLI frontend."""
 import sys, os, re, json, shutil, tempfile, subprocess, threading, queue, hashlib
 from pathlib import Path
 import tkinter as tk
@@ -40,7 +40,7 @@ def cmd_upload(cli,fqbn,folder,build,port):
     return [cli,"upload","--fqbn",fqbn,"--port",port,"--input-dir",str(build),str(folder)]
 class App:
     def __init__(self,r):
-        self.r=r; r.title("ESP Workbench 1.0.1-night"); r.geometry("1180x800"); r.minsize(900,600)
+        self.r=r; r.title("ESP Workbench 1.0.2-night"); r.geometry("1180x800"); r.minsize(900,600)
         self.cli=tk.StringVar(value=shutil.which("arduino-cli") or "")
         self.chip=tk.StringVar(value=""); self.port=tk.StringVar(); self.board=tk.StringVar(); self.opts=tk.StringVar()
         self.status=tk.StringVar(value="Готово • выберите проект и плату")
