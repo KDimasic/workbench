@@ -9,3 +9,5 @@ __pycache__/
 *.elf
 *.map
 build/
+setup.log
+.espworkbench-owned.json
